@@ -16,7 +16,7 @@ jobs:
   develop:
     runs-on: ubuntu-latest
     # (a roll is about six minutes here: every roll he hands in goes in one run)
-    timeout-minutes: 90
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -25,9 +25,11 @@ jobs:
       - run: npm install --no-save --no-package-lock playwright@1.63.0
       - run: npx playwright install --with-deps --only-shell chromium
       - run: node .github/develop.mjs
-      - name: keep them
+      - name: keep completed rolls
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add photos
-          git diff --cached --quiet || { git commit -m "a roll developed"; git pull --rebase; git push; }
+          test -s "$RUNNER_TEMP/.developed-rolls" || exit 0
+          while IFS= read -r id; do git add -- "photos/$id"; done < "$RUNNER_TEMP/.developed-rolls"
+          git diff --cached --quiet || { git commit -m "a roll developed"; git pull --rebase --autostash; git push; }
