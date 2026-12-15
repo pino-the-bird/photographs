@@ -1,0 +1,92 @@
+{
+  "for": "r004+r005+r006+r007+r008+r009+r010:1797307563395",
+  "roll": "r006",
+  "at": "2026-12-15T04:52:08.002Z",
+  "photos": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "of": "the soup",
+      "why": "get a visual cue for the piece",
+      "at": 1795394955942
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "of": "the studio",
+      "why": "bench closed, need a fresh sound",
+      "at": 1795396202100
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "of": "the junk heap",
+      "why": "capture the chaos for later remix",
+      "at": 1795397368388
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "of": "the train desk in the old tube carriage",
+      "why": "capture the flat vibe of the desk after a run",
+      "at": 1795398532701
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "of": "the shrine",
+      "why": "sketch the cat statue",
+      "at": 1795400035692
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "of": "the pond",
+      "why": "sketch the cat statue",
+      "at": 1795401002638
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "of": "the shrine",
+      "why": "capture the shrine vibe",
+      "at": 1795401998771
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "of": "the lookout",
+      "why": "capture the shrine vibe",
+      "at": 1795403572679
+    },
+    {
+      "n": 9,
+      "file": "09.png",
+      "of": "the shrine",
+      "why": "capture the vibe for the market edit",
+      "at": 1795405184212
+    },
+    {
+      "n": 10,
+      "file": "10.png",
+      "of": "the mushrooms",
+      "why": "to capture vibe",
+      "at": 1795406600693
+    },
+    {
+      "n": 11,
+      "file": "11.png",
+      "of": "the ticket machine at the monorail station",
+      "why": "capture the raw edge I hear when I play it",
+      "at": 1795408337496
+    },
+    {
+      "n": 12,
+      "file": "12.png",
+      "of": "the library",
+      "why": null,
+      "at": 1795410165831
+    }
+  ],
+  "of": "3c72bd4f2ee3df49151ef2a0e6dc44176a6dd68d"
+}
