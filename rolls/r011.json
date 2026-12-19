@@ -1,0 +1,257 @@
+{
+  "id": "r011",
+  "shots": [
+    {
+      "n": 1,
+      "at": 1797677690233,
+      "pos": {
+        "x": -15.32346749407185,
+        "z": -53.167316093392984
+      },
+      "target": {
+        "x": -14.454,
+        "z": -54.52
+      },
+      "facing": -0.9995190141907822,
+      "of": {
+        "entityId": "activity_museum",
+        "label": "the museum"
+      },
+      "why": "capture the vibe while the crowd watches",
+      "dayPhase": 0.5426878994282474,
+      "wetness": 0.06030758107958095,
+      "overcast": 0.051261443917643805
+    },
+    {
+      "n": 2,
+      "at": 1797678796427,
+      "pos": {
+        "x": 1.4305881679257166,
+        "z": 4.620153125590867
+      },
+      "target": {
+        "x": 0,
+        "z": 0
+      },
+      "facing": -1.8710743071838922,
+      "of": {
+        "entityId": "artifact_shrine",
+        "label": "the shrine"
+      },
+      "why": "capture the leaf tag for later",
+      "dayPhase": 0.6127464931782473,
+      "wetness": 0.1531862124631404,
+      "overcast": 0.13020828059366935
+    },
+    {
+      "n": 3,
+      "at": 1797679872792,
+      "pos": {
+        "x": 1.9673463914806972,
+        "z": -53.433001791552535
+      },
+      "target": {
+        "x": 1.26,
+        "z": -54.268
+      },
+      "facing": -2.273617913566356,
+      "of": {
+        "entityId": "activity_tattoo",
+        "label": "the tattoo parlour"
+      },
+      "why": "capture the note that says it should hurt a little",
+      "dayPhase": 0.6807673265115807,
+      "wetness": 0.07519717757220873,
+      "overcast": 0.06391760093637741
+    },
+    {
+      "n": 4,
+      "at": 1797680883921,
+      "pos": {
+        "x": 26.376615209676988,
+        "z": -4.42226731715906
+      },
+      "target": {
+        "x": 25.565,
+        "z": -5.527
+      },
+      "facing": -2.2044145621306592,
+      "of": {
+        "entityId": "food_mcdonalds",
+        "label": "the mcdonalds"
+      },
+      "why": "capture the pressed flower in the tip jar",
+      "dayPhase": 0.7418480556782473,
+      "wetness": 0.08024444598111176,
+      "overcast": 0.068207779083945
+    },
+    {
+      "n": 5,
+      "at": 1797681987099,
+      "pos": {
+        "x": -24.806092605580595,
+        "z": 46.64028967797312
+      },
+      "target": {
+        "x": -26.256,
+        "z": 47.694
+      },
+      "facing": 2.5131428017759934,
+      "of": {
+        "entityId": "activity_phone",
+        "label": "the payphone"
+      },
+      "why": "I need a reference of the empty payphone for the next glitch",
+      "dayPhase": 0.8116071702615807,
+      "wetness": 0.3097661294824069,
+      "overcast": 0.3533012100600459
+    },
+    {
+      "n": 6,
+      "at": 1797682906959,
+      "pos": {
+        "x": 61.90045551237227,
+        "z": -100.50562358832963
+      },
+      "target": {
+        "x": 67.57,
+        "z": -97.15
+      },
+      "facing": 0.5344188443943528,
+      "of": {
+        "entityId": "activity_laundrette",
+        "label": "the laundrette"
+      },
+      "why": "capture the steam smiley before it fades",
+      "dayPhase": 0.8656175869282473,
+      "wetness": 0.16232368100571798,
+      "overcast": 0.16797512885485985
+    },
+    {
+      "n": 7,
+      "at": 1797684494125,
+      "pos": {
+        "x": -17.303763624947106,
+        "z": 6.139319890187006
+      },
+      "target": {
+        "x": -18.61,
+        "z": 7.25
+      },
+      "facing": 2.4369300835588197,
+      "of": {
+        "entityId": "food_apple_tree",
+        "label": "the apple tree"
+      },
+      "why": "capture the fresh fruit before it runs out",
+      "dayPhase": 0.1836955014878401,
+      "wetness": 0.08505621685895935,
+      "overcast": 0.07229778433011545
+    },
+    {
+      "n": 8,
+      "at": 1797685463168,
+      "pos": {
+        "x": 1.403199987154478,
+        "z": 4.630514258434335
+      },
+      "target": {
+        "x": 0,
+        "z": 0
+      },
+      "facing": -1.8650336310248488,
+      "of": {
+        "entityId": "artifact_shrine",
+        "label": "the shrine"
+      },
+      "why": "to capture Dot’s path and the cat statue for the next glitch visual",
+      "dayPhase": 0.2450529233628401,
+      "wetness": 0.08124182690407362,
+      "overcast": 0.06905555286846259
+    },
+    {
+      "n": 9,
+      "at": 1797686540027,
+      "pos": {
+        "x": -8.057767058951407,
+        "z": 48.01750150597419
+      },
+      "target": {
+        "x": -9.35,
+        "z": 48.586
+      },
+      "facing": 2.727140240587767,
+      "of": {
+        "entityId": "food_bakery",
+        "label": "the bakery"
+      },
+      "why": "smell of fresh pastries",
+      "dayPhase": 0.3133146421128401,
+      "wetness": 0.07578675568017881,
+      "overcast": 0.06441874232815199
+    },
+    {
+      "n": 10,
+      "at": 1797687696315,
+      "pos": {
+        "x": 51.25000365213144,
+        "z": -14.050762351758216
+      },
+      "target": {
+        "x": 51.8,
+        "z": -14.5
+      },
+      "facing": -0.6849019158801063,
+      "of": {
+        "entityId": "activity_junkheap",
+        "label": "the junk heap"
+      },
+      "why": "grab the dog pic for a new idea",
+      "dayPhase": 0.38668703794617343,
+      "wetness": 0.0685703581351237,
+      "overcast": 0.058284804414855146
+    },
+    {
+      "n": 11,
+      "at": 1797688690902,
+      "pos": {
+        "x": -13.625166257749456,
+        "z": -53.69795522697114
+      },
+      "target": {
+        "x": -14.454,
+        "z": -54.52
+      },
+      "facing": -2.3603068042657895,
+      "of": {
+        "entityId": "activity_museum",
+        "label": "the museum"
+      },
+      "why": "grab the keys for later",
+      "dayPhase": 0.4497892514878401,
+      "wetness": 0.1095302234418256,
+      "overcast": 0.0931006899256962
+    },
+    {
+      "n": 12,
+      "at": 1797689769577,
+      "pos": {
+        "x": -15.653750673192603,
+        "z": -53.38117525260095
+      },
+      "target": {
+        "x": -14.454,
+        "z": -54.52
+      },
+      "facing": -0.7593514741858574,
+      "of": {
+        "entityId": "activity_museum",
+        "label": "the museum"
+      },
+      "why": "the one shot left and the key to the old station is there",
+      "dayPhase": 0.5182560483628401,
+      "wetness": 0.05242912231857395,
+      "overcast": 0.04456475397078785
+    }
+  ]
+}
