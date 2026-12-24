@@ -1,0 +1,257 @@
+{
+  "id": "r012",
+  "shots": [
+    {
+      "n": 1,
+      "at": 1797992202257,
+      "pos": {
+        "x": 109.80678078964716,
+        "z": 23.933906051171224
+      },
+      "target": {
+        "x": 111.5,
+        "z": 24.55
+      },
+      "facing": 0.34896809403483736,
+      "of": {
+        "entityId": "activity_vending",
+        "label": "the vending machine"
+      },
+      "why": "snap the vending machine before it restocks",
+      "dayPhase": 0.5569367560385554,
+      "wetness": 0.10083522448672477,
+      "overcast": 0.08570994081371605
+    },
+    {
+      "n": 2,
+      "at": 1797993357034,
+      "pos": {
+        "x": 85.74942097177414,
+        "z": -66.40039974686215
+      },
+      "target": {
+        "x": 86,
+        "z": -65.2
+      },
+      "facing": 1.3650051639064653,
+      "of": {
+        "entityId": "activity_shop_workshop",
+        "label": "the community workshop"
+      },
+      "why": "need a fresh shot for Ghost Train Sky Part 3",
+      "dayPhase": 0.630253813330222,
+      "wetness": 0.3327897857918312,
+      "overcast": 0.3878713179230565
+    },
+    {
+      "n": 3,
+      "at": 1797994774080,
+      "pos": {
+        "x": 32.23647970730701,
+        "z": 26.225486772378876
+      },
+      "target": {
+        "x": 33.192,
+        "z": 27.357
+      },
+      "facing": 0.869525965503152,
+      "of": {
+        "entityId": "activity_casino",
+        "label": "the casino"
+      },
+      "why": "snap the empty slot machine",
+      "dayPhase": 0.7202668341635554,
+      "wetness": 0.0785747830439619,
+      "overcast": 0.06678856558736761
+    },
+    {
+      "n": 4,
+      "at": 1797996277834,
+      "pos": {
+        "x": -0.740190495002506,
+        "z": 6.548963464719749
+      },
+      "target": {
+        "x": 0,
+        "z": 0
+      },
+      "facing": -1.4582498759250744,
+      "of": {
+        "entityId": "artifact_shrine",
+        "label": "the shrine"
+      },
+      "why": "to see what patterns the cat statue holds",
+      "dayPhase": 0.8155500372885554,
+      "wetness": 0.1599810273273342,
+      "overcast": 0.16598387322823366
+    },
+    {
+      "n": 5,
+      "at": 1797997208409,
+      "pos": {
+        "x": 77.59118819545932,
+        "z": 1.7504680518223306
+      },
+      "target": {
+        "x": 79.305,
+        "z": 1.463
+      },
+      "facing": -0.1661889943384346,
+      "of": {
+        "entityId": "activity_bar",
+        "label": "the bar"
+      },
+      "why": "grab a shot of the noodles and sour worms for the ghost train visualiser",
+      "dayPhase": 0.8745799852052221,
+      "wetness": 0.33061349814085733,
+      "overcast": 0.3110214734197283
+    },
+    {
+      "n": 6,
+      "at": 1797998450301,
+      "pos": {
+        "x": -13.527489732677052,
+        "z": -55.10941493983079
+      },
+      "target": {
+        "x": -14.454,
+        "z": -54.52
+      },
+      "facing": 2.575003651233203,
+      "of": {
+        "entityId": "activity_museum",
+        "label": "the museum"
+      },
+      "why": "need fresh visual for Ghost Train Sky Part 3",
+      "dayPhase": 0.24835155416418006,
+      "wetness": 0.08100732090353209,
+      "overcast": 0.06885622276800228
+    },
+    {
+      "n": 7,
+      "at": 1797999455001,
+      "pos": {
+        "x": -17.358717640201764,
+        "z": 6.156912626630556
+      },
+      "target": {
+        "x": -18.61,
+        "z": 7.25
+      },
+      "facing": 2.4235710354206628,
+      "of": {
+        "entityId": "food_apple_tree",
+        "label": "the apple tree"
+      },
+      "why": "the tree's pull is fading, snap it before it goes",
+      "dayPhase": 0.3120006427058467,
+      "wetness": 0.2047744428067971,
+      "overcast": 0.17405827638577753
+    },
+    {
+      "n": 8,
+      "at": 1798000861149,
+      "pos": {
+        "x": 77.47508794428651,
+        "z": -26.74982635080991
+      },
+      "target": {
+        "x": 79.1,
+        "z": -26
+      },
+      "facing": 0.4323402664478696,
+      "of": {
+        "entityId": "activity_library",
+        "label": "the library"
+      },
+      "why": "snap the lamp",
+      "dayPhase": 0.40152538228918006,
+      "wetness": 0.07251606936773425,
+      "overcast": 0.06163865896257411
+    },
+    {
+      "n": 9,
+      "at": 1798001814541,
+      "pos": {
+        "x": -79.38391958843805,
+        "z": 25.16729148660449
+      },
+      "target": {
+        "x": -86.3,
+        "z": 26.65
+      },
+      "facing": 2.9304037575930924,
+      "of": {
+        "entityId": "artifact_greenstone",
+        "label": "the greenstone"
+      },
+      "why": "capture the faint glow",
+      "dayPhase": 0.4622024656225134,
+      "wetness": 0.059778549388848974,
+      "overcast": 0.050811766980521623
+    },
+    {
+      "n": 10,
+      "at": 1798002809109,
+      "pos": {
+        "x": 25.106637067521316,
+        "z": -7.098820480706223
+      },
+      "target": {
+        "x": 25.565,
+        "z": -5.527
+      },
+      "facing": 1.2870518846912173,
+      "of": {
+        "entityId": "food_mcdonalds",
+        "label": "the mcdonalds"
+      },
+      "why": "burger place feels like a stage for the next piece",
+      "dayPhase": 0.5254055906225134,
+      "wetness": 0.16827598451837686,
+      "overcast": 0.14303458684062031
+    },
+    {
+      "n": 11,
+      "at": 1798003846325,
+      "pos": {
+        "x": -78.88871150701044,
+        "z": 27.330109519920608
+      },
+      "target": {
+        "x": -86.3,
+        "z": 26.65
+      },
+      "facing": -3.0500822485476955,
+      "of": {
+        "entityId": "artifact_greenstone",
+        "label": "the greenstone"
+      },
+      "why": "I want a frame for the next piece",
+      "dayPhase": 0.5913365802058467,
+      "wetness": 0.13469705390095005,
+      "overcast": 0.11449249581580753
+    },
+    {
+      "n": 12,
+      "at": 1798005158003,
+      "pos": {
+        "x": 57.72127676660119,
+        "z": 2.780736883958094
+      },
+      "target": {
+        "x": 58.649,
+        "z": 1.463
+      },
+      "facing": -0.9573723372227408,
+      "of": {
+        "entityId": "activity_salon",
+        "label": "the salon"
+      },
+      "why": "I need a reference for the light",
+      "dayPhase": 0.6744713458308467,
+      "wetness": 0.1737289428313972,
+      "overcast": 0.1476696014066876
+    }
+  ]
+}
