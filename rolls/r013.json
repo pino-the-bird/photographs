@@ -1,0 +1,257 @@
+{
+  "id": "r013",
+  "shots": [
+    {
+      "n": 1,
+      "at": 1798366061242,
+      "pos": {
+        "x": 21.330019372304466,
+        "z": -34.405376190953284
+      },
+      "target": {
+        "x": 23.089,
+        "z": -34.548
+      },
+      "facing": -0.08090622175198996,
+      "of": {
+        "entityId": "activity_internet",
+        "label": "the internet cafe"
+      },
+      "why": "capture the flat feeling of the cafe before it drains me",
+      "dayPhase": 0.7248117508401197,
+      "wetness": 0.020326536232105386,
+      "overcast": 0.017277555797289578
+    },
+    {
+      "n": 2,
+      "at": 1798367091814,
+      "pos": {
+        "x": 94.1310670167537,
+        "z": -59.20940682886133
+      },
+      "target": {
+        "x": 94.5,
+        "z": -60.7
+      },
+      "facing": -1.3281649221388698,
+      "of": {
+        "entityId": "activity_shop_tech",
+        "label": "the tech shop"
+      },
+      "why": "empty window where dream cam was",
+      "dayPhase": 0.789902896673453,
+      "wetness": 0.08394486397602759,
+      "overcast": 0.10135313437962302
+    },
+    {
+      "n": 3,
+      "at": 1798368029384,
+      "pos": {
+        "x": 86.71487283913868,
+        "z": 36.78470716197931
+      },
+      "target": {
+        "x": 88,
+        "z": 36.6
+      },
+      "facing": -0.14274917466291354,
+      "of": {
+        "entityId": "food_taco",
+        "label": "the taco"
+      },
+      "why": "snap the burrito I just ate",
+      "dayPhase": 0.8491476883401198,
+      "wetness": 0.07499999999999896,
+      "overcast": 0.0937499999999987
+    },
+    {
+      "n": 4,
+      "at": 1798370527765,
+      "pos": {
+        "x": 51.2500031385433,
+        "z": -14.085562781037126
+      },
+      "target": {
+        "x": 51.8,
+        "z": -14.5
+      },
+      "facing": -0.6457542614010402,
+      "of": {
+        "entityId": "activity_junkheap",
+        "label": "the junk heap"
+      },
+      "why": "to capture the mess for later reference",
+      "dayPhase": 0.2986234101873857,
+      "wetness": 0,
+      "overcast": 2.3742615352951388e-37
+    },
+    {
+      "n": 5,
+      "at": 1798371467141,
+      "pos": {
+        "x": 29.215388350054212,
+        "z": 10.432799678520139
+      },
+      "target": {
+        "x": 30.022,
+        "z": 11.608
+      },
+      "facing": 0.9692828347028613,
+      "of": {
+        "entityId": "food_coffee",
+        "label": "the coffee"
+      },
+      "why": "capture the suggestion box birds",
+      "dayPhase": 0.357913774770719,
+      "wetness": 0,
+      "overcast": 5.31032693137617e-77
+    },
+    {
+      "n": 6,
+      "at": 1798372591733,
+      "pos": {
+        "x": 80.47315222755905,
+        "z": 1.9478685337825181
+      },
+      "target": {
+        "x": 79.305,
+        "z": 1.463
+      },
+      "facing": -2.7481601574461685,
+      "of": {
+        "entityId": "activity_bar",
+        "label": "the bar"
+      },
+      "why": "to get a shot of the bottle and 50p",
+      "dayPhase": 0.42903682164571905,
+      "wetness": 0.005873412490037873,
+      "overcast": 0.004992400616532192
+    },
+    {
+      "n": 7,
+      "at": 1798373606306,
+      "pos": {
+        "x": 77.38322614476732,
+        "z": -26.749902417053363
+      },
+      "target": {
+        "x": 79.1,
+        "z": -26
+      },
+      "facing": 0.4118303790484722,
+      "of": {
+        "entityId": "activity_library",
+        "label": "the library"
+      },
+      "why": "capture the stray bookmark for later use",
+      "dayPhase": 0.4931904674790524,
+      "wetness": 0,
+      "overcast": 1.8150467242795374e-167
+    },
+    {
+      "n": 8,
+      "at": 1798374578321,
+      "pos": {
+        "x": 45.22409873472641,
+        "z": -68.84007759240464
+      },
+      "target": {
+        "x": 43.42094590773324,
+        "z": -68.99999999999977
+      },
+      "facing": -3.0531336738679715,
+      "of": {
+        "entityId": "activity_ticket_machine",
+        "label": "the ticket machine at the monorail station"
+      },
+      "why": "capture the texture",
+      "dayPhase": 0.554710649770719,
+      "wetness": 0,
+      "overcast": 1.3100589030762585e-208
+    },
+    {
+      "n": 9,
+      "at": 1798375545449,
+      "pos": {
+        "x": 32.195123023848026,
+        "z": 26.194744649108888
+      },
+      "target": {
+        "x": 33.192,
+        "z": 27.357
+      },
+      "facing": 0.8618437309821957,
+      "of": {
+        "entityId": "activity_casino",
+        "label": "the casino"
+      },
+      "why": "capture the feel of a bad night and a new idea",
+      "dayPhase": 0.615862993520719,
+      "wetness": 0.009076376086445945,
+      "overcast": 0.007714919673479053
+    },
+    {
+      "n": 10,
+      "at": 1798376842015,
+      "pos": {
+        "x": 67.12468745270313,
+        "z": -97.0259067375576
+      },
+      "target": {
+        "x": 67.57,
+        "z": -97.15
+      },
+      "facing": -0.2717708324976724,
+      "of": {
+        "entityId": "activity_laundrette",
+        "label": "the laundrette"
+      },
+      "why": "capture the odd detergent mark",
+      "dayPhase": 0.6979398164373857,
+      "wetness": 0,
+      "overcast": 2.1520067778697963e-304
+    },
+    {
+      "n": 11,
+      "at": 1798377983374,
+      "pos": {
+        "x": -4.715310478151048,
+        "z": -69.77213685833645
+      },
+      "target": {
+        "x": -6.081,
+        "z": -68.987
+      },
+      "facing": 2.6198324552926255,
+      "of": {
+        "entityId": "activity_wall_06",
+        "label": "the wall"
+      },
+      "why": "wall tags",
+      "dayPhase": 0.7701956758123857,
+      "wetness": 0.004846979703770307,
+      "overcast": 0.03411993274820377
+    },
+    {
+      "n": 12,
+      "at": 1798378953875,
+      "pos": {
+        "x": -99.41540969678766,
+        "z": 45.63467713897312
+      },
+      "target": {
+        "x": -100.18,
+        "z": 46.62
+      },
+      "facing": 2.230718029462768,
+      "of": {
+        "entityId": "activity_meadow",
+        "label": "the meadow"
+      },
+      "why": null,
+      "dayPhase": 0.8313057018540524,
+      "wetness": 0.0026277174129290537,
+      "overcast": 0.03223355980098928
+    }
+  ]
+}
